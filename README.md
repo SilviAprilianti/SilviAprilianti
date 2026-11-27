@@ -16,5 +16,5 @@ Mathematics undergraduate at UIN Syarif Hidayatullah Jakarta (Class of 2024) wit
 
 
 # Contact 
-Email: silviaprilianti55@gmail.com · LinkedIn: [silviaprilianti](www.linkedin.com/in/silviaprilianti)
+Email: silviaprilianti55@gmail.com · LinkedIn: [silviaprilianti](https://www.linkedin.com/in/silviaprilianti)
 
