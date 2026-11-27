@@ -8,8 +8,8 @@ Mathematics undergraduate at UIN Syarif Hidayatullah Jakarta (Class of 2024) wit
 - **Tutor Matematika SD–SMP**, les private (2025 – sekarang)
 
 # Performance
-- Lomba esai IPB Mathematics Challenge (IMC) 2026: Finalis Essay Challenge IPB Mathematics Challenge 2026
-- Sekretaris Departemen Terbaik HIMATIKA UIN Syarif Hidayatullah Jakarta Kabinet Nawasena Periode 20255/2026
+- Lomba Essay IPB Mathematics Challenge (IMC) 2026: Finalis Essay Challenge IPB Mathematics Challenge 2026
+- Sekretaris Departemen Terbaik HIMATIKA UIN Syarif Hidayatullah Jakarta Kabinet Nawasena Periode 2025/2026
 
 # Skills
 `Data Analysis` `Data Preprocessing` `R Studio` `Google Colab` `Microsoft Office`
