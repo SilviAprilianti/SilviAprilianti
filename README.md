@@ -3,8 +3,8 @@
 Mathematics undergraduate at UIN Syarif Hidayatullah Jakarta (Class of 2024) with a passion for data wrangling, visual storytelling, and math education. I enjoy breaking down complex problems into clear, intuitive insights—whether through dashboards or in the classroom.
 
 # Experience
-- **Kepala Departemen Pengembangan Riset dan Akademik**, HIMATIKA (2026 – sekarang)
-- **Sekretaris Departemen**, HIMATIKA (2025 – 2026)
+- **Kepala Departemen Pengembangan Riset dan Akademik (PRISMA)**, HIMATIKA (2026 – sekarang)
+- **Sekretaris Departemen Pengembangan Riset dan Akademik (PRISMA)**, HIMATIKA (2025 – 2026)
 - **Tutor Matematika SD–SMP**, les private (2025 – sekarang)
 
 # Performance
