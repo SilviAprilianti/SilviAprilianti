@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hello I'm Silvi Aprilianti👋
 
-<!--
-**SilviAprilianti/SilviAprilianti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mathematics undergraduate at UIN Syarif Hidayatullah Jakarta (Class of 2024) with a passion for data wrangling, visual storytelling, and math education. I enjoy breaking down complex problems into clear, intuitive insights—whether through dashboards or in the classroom.
 
-Here are some ideas to get you started:
+# Experience
+- **Kepala Departemen Pengembangan Riset dan Akademik**, HIMATIKA (2026 – sekarang)
+- **Sekretaris Departemen**, HIMATIKA (2025 – 2026)
+- **Tutor Matematika SD–SMP**, les private (2025 – sekarang)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Performance
+- Lomba esai IPB Mathematics Challenge (IMC) 2026: Finalis Essay Challenge IPB Mathematics Challenge 2026
+- Sekretaris Departemen Terbaik HIMATIKA UIN Syarif Hidayatullah Jakarta Kabinet Nawasena Periode 20255/2026
+
+# Skills
+`Data Analysis` `Data Preprocessing` `R Studio` `Google Colab` `Microsoft Office`
+
+
+# Contact 
+Email: silviaprilianti55@gmail.com · LinkedIn: [silviaprilianti](www.linkedin.com/in/silviaprilianti)
+
